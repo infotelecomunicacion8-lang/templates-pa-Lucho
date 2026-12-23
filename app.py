@@ -1,29 +1,23 @@
 import streamlit as st
 
-st.title("Plantilla - Atención Cliente 📝")
+st.title("Bloc de Notas 📝")
 
-nombre = st.text_input("Nombre")
-rut = st.text_input("Rut")
-servicio = st.text_input("Servicio")
-consulta = st.text_area("Consulta")
-solucion = st.text_area("Solución")
-ejecutivo = st.text_input("Nombre Ejecutivo")
+texto = st.text_area(
+    "Escriba aquí:",
+    value="""Nombre:
+Rut:
+Servicio:
 
-if st.button("Crear bloc de notas"):
-    texto_final = f"""Nombre: {nombre}
-Rut: {rut}
-Servicio: {servicio}
+Consulta:
+Solución:
 
-Consulta: {consulta}
-Solución: {solucion}
+Atte Ejecutivo""",
+    height=300
+)
 
-Atte {ejecutivo}"""
-
-    st.code(texto_final)
-
-    st.download_button(
-        "⬇️ Descargar Bloc de Notas",
-        data=texto_final,
-        file_name=f"{nombre} - {servicio}.txt",
-        mime="text/plain"
-    )
+st.download_button(
+    "⬇️ Descargar Bloc de Notas",
+    data=texto,
+    file_name="nota.txt",
+    mime="text/plain"
+)
