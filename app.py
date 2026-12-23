@@ -12,7 +12,7 @@ Solución:
 Atte Ejecutivo"""
 
 st.download_button(
-    "⬇️ Descargar Bloc de Notas",
+    "⬇️ Descargar Template 1",
     data=plantilla,
     file_name="template1.txt",
     mime="text/plain"
@@ -30,7 +30,7 @@ Solución:
 Atte Ejecutivo"""
 
 st.download_button(
-    "⬇️ Descargar Bloc de Notas",
+    "⬇️ Descargar Template 2",
     data=plantilla,
     file_name="template2.txt",
     mime="text/plain"
