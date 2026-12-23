@@ -14,7 +14,7 @@ Atte Ejecutivo"""
 st.download_button(
     "⬇️ Descargar Bloc de Notas",
     data=plantilla,
-    file_name="plantilla.txt",
+    file_name="template1.txt",
     mime="text/plain"
 )
 
@@ -32,6 +32,6 @@ Atte Ejecutivo"""
 st.download_button(
     "⬇️ Descargar Bloc de Notas",
     data=plantilla,
-    file_name="plantilla.txt",
+    file_name="template2.txt",
     mime="text/plain"
 )
