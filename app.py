@@ -1,6 +1,6 @@
 import streamlit as st
 
-
+st.title("Templates 📝")
 
 plantilla = """Nombre:
 Rut:
@@ -18,7 +18,7 @@ st.download_button(
     mime="text/plain"
 )
 
-st.title("Template 1 📝")
+
 
 plantilla = """Nombre:
 Rut:
