@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Template 2 📝")
+
 
 plantilla = """Nombre:
 Rut:
